@@ -17,7 +17,9 @@ connectCloudinary()
 // middlewares
 app.use(express.json())
 app.use(cors({
-    origin: ['https://forever-e-commerce-fronted.vercel.app/','https://forever-e-commerce-admin-six.vercel.app/','http://localhost:5173/','http://localhost:5174/']
+    origin: ['https://forever-e-commerce-fronted.vercel.app/','https://forever-e-commerce-admin-six.vercel.app/','http://localhost:5173/','http://localhost:5174/'],
+    methods: "GET, POST, PUT, DELETE, PATCH ",
+    credentials: true,
 }))
 
 // api endpoints
